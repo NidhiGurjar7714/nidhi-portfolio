@@ -7,14 +7,39 @@
   <meta name="description" content="Nidhi Gurjar is a Full Stack Developer and AI / Agentic AI Engineer in Jaipur with 6+ years of experience in LangChain, LangGraph, RAG, FastAPI, React.js, and Next.js.">
   <meta name="author" content="Nidhi Gurjar">
   <meta name="theme-color" content="#070b14">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://nidhigurjar7714.github.io/nidhi-portfolio/">
   <meta property="og:title" content="Nidhi Gurjar | Full Stack Developer &amp; AI / Agentic AI Engineer">
   <meta property="og:description" content="Full Stack Developer and AI / Agentic AI Engineer with 6+ years of experience building production systems, RAG pipelines, and multi-agent workflows.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nidhigurjar7714.github.io/nidhi-portfolio/">
+  <meta property="og:image" content="https://nidhigurjar7714.github.io/nidhi-portfolio/assets/profile.jpg">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Nidhi Gurjar | Full Stack Developer &amp; AI / Agentic AI Engineer">
+  <meta name="twitter:description" content="Full Stack Developer and AI / Agentic AI Engineer with 6+ years of experience building production systems, RAG pipelines, and multi-agent workflows.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="image" href="assets/profile.jpg">
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Nidhi Gurjar",
+      "jobTitle": "Full Stack Developer and AI / Agentic AI Engineer",
+      "email": "nidhigurjar7714@gmail.com",
+      "url": "https://nidhigurjar7714.github.io/nidhi-portfolio/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Jaipur",
+        "addressRegion": "Rajasthan",
+        "addressCountry": "IN"
+      },
+      "sameAs": ["https://linkedin.com/in/nidhigurjar"]
+    }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -43,7 +68,7 @@
           <h1>Nidhi Gurjar</h1>
           <p class="hero-role">Full Stack Developer · AI / Agentic AI Engineer</p>
           <p class="hero-lead">I build production full-stack systems and agentic AI workflows with LangChain, LangGraph, RAG, FastAPI, and Next.js.</p>
-          <p class="hero-meta">Jaipur, Rajasthan, India · 6+ years · Grand View Research</p>
+          <p class="hero-meta">Jaipur, Rajasthan, India · 6+ years · Previously at Grand View Research</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#work">See selected work</a>
             <a class="btn btn-ghost" href="#contact">Contact</a>
@@ -52,7 +77,7 @@
 
         <figure class="portrait">
           <!-- PHOTO: save your picture as assets/profile.jpg -->
-          <img id="profile-photo" src="assets/profile.jpg" alt="Portrait of Nidhi Gurjar" width="420" height="520" hidden>
+          <img id="profile-photo" src="assets/profile.jpg" alt="Portrait of Nidhi Gurjar" width="420" height="520" decoding="async" fetchpriority="high" hidden>
           <div class="portrait-fallback" id="profile-fallback">
             <span>NG</span>
             <p>Nidhi Gurjar</p>
@@ -84,16 +109,16 @@
 
     <section class="section" id="work">
       <div class="wrap">
-        <header class="section-head">
+        <header class="section-head reveal">
           <p class="kicker">Selected work</p>
           <h2>Systems shipped in production roles</h2>
           <p>Employment projects. Source code is proprietary. Horizon has a public product page.</p>
         </header>
 
-        <article class="feature-case">
+        <article class="feature-case reveal">
           <div class="feature-top">
             <p class="kicker">01 · Flagship</p>
-            <p class="case-tag">Grand View Research · 2025–2026</p>
+            <p class="case-tag">Grand View Research · 2025–2026 · Previous employment</p>
           </div>
           <h3>Prism AI</h3>
           <p class="case-sub">Enterprise agentic AI workflow platform</p>
@@ -117,11 +142,83 @@
             <li>Docker</li>
             <li>MCP</li>
           </ul>
+
+          <details class="case-details">
+            <summary>View Prism AI case study</summary>
+            <div class="case-details-body">
+              <section>
+                <h4>Problem statement</h4>
+                <p>Enterprise users needed a practical way to design and run multi-step AI workflows, and to retrieve answers from documents, without assembling LangGraph orchestration, retrieval, and tool calling by hand for every task.</p>
+              </section>
+              <section>
+                <h4>Project objectives</h4>
+                <ul class="plain-list">
+                  <li>Provide a no-code, drag-and-drop builder for AI workflows.</li>
+                  <li>Orchestrate multiple agents for multi-step tasks.</li>
+                  <li>Support RAG-based document intelligence over stored content.</li>
+                  <li>Expose authenticated FastAPI services for orchestration and agent execution.</li>
+                  <li>Connect external tools through MCP, including web search, and support DeepAgent mode.</li>
+                </ul>
+              </section>
+              <section>
+                <h4>Technical contributions</h4>
+                <ul class="plain-list">
+                  <li>Built Prism AI with Next.js, FastAPI, LangGraph, LangChain, and React Flow.</li>
+                  <li>Engineered RAG pipelines with OpenAI embeddings and Qdrant.</li>
+                  <li>Developed FastAPI services for workflow orchestration, agent execution, and authentication.</li>
+                  <li>Integrated AWS S3 and Dockerized frontend and backend services.</li>
+                  <li>Implemented MCP tool calling, DuckDuckGo search, and DeepAgent mode.</li>
+                </ul>
+              </section>
+              <section>
+                <h4>LangGraph agent orchestration</h4>
+                <p>Workflow steps designed in the React Flow builder are executed as a LangGraph multi-agent flow. LangGraph coordinates agent steps, tool use, and task handoff so a request can move through more than one agent before a result is returned. DeepAgent mode supports longer multi-step tasks on the same orchestration path.</p>
+              </section>
+              <section>
+                <h4>RAG pipeline with embeddings and Qdrant</h4>
+                <p>Documents are chunked, converted into OpenAI embeddings, and stored for semantic search in Qdrant. At query time, the pipeline retrieves relevant chunks and supplies that context to the language model so answers stay grounded in the indexed documents.</p>
+              </section>
+              <section>
+                <h4>FastAPI backend architecture</h4>
+                <p>FastAPI services handle authentication, workflow orchestration, and agent execution. PostgreSQL stores application data, AWS S3 stores files, and the frontend and backend services are Dockerized for delivery.</p>
+              </section>
+              <section>
+                <h4>MCP tool integration</h4>
+                <p>MCP tool calling lets agents use external tools during a workflow. The implemented tools include DuckDuckGo web search, so an agent can look up current information when a task needs it.</p>
+              </section>
+
+              <figure class="arch">
+                <figcaption>Prism AI technical architecture</figcaption>
+                <ol class="arch-flow">
+                  <li>
+                    <strong>Interface</strong>
+                    <span>Next.js and React Flow workflow builder</span>
+                  </li>
+                  <li>
+                    <strong>API layer</strong>
+                    <span>FastAPI authentication, orchestration, and agent execution</span>
+                  </li>
+                  <li>
+                    <strong>Agent runtime</strong>
+                    <span>LangGraph and LangChain multi-agent workflows, including DeepAgent mode</span>
+                  </li>
+                  <li>
+                    <strong>Retrieval and tools</strong>
+                    <span>RAG with OpenAI embeddings and Qdrant, plus MCP tools such as DuckDuckGo search</span>
+                  </li>
+                  <li>
+                    <strong>Data and delivery</strong>
+                    <span>PostgreSQL, AWS S3, and Dockerized services</span>
+                  </li>
+                </ol>
+              </figure>
+            </div>
+          </details>
           <p class="note">Developed as part of professional employment. Source code is proprietary.</p>
         </article>
 
         <div class="case-grid">
-          <article class="case-card">
+          <article class="case-card reveal">
             <p class="kicker">02</p>
             <h3>Horizon</h3>
             <p class="case-sub">Market intelligence platform</p>
@@ -133,9 +230,31 @@
               <li>MongoDB</li>
               <li>LangChain</li>
             </ul>
+            <details class="case-details">
+              <summary>View Horizon project details</summary>
+              <div class="case-details-body">
+                <section>
+                  <h4>Project overview</h4>
+                  <p>Horizon is Grand View Research’s public market intelligence platform. It publishes market statistics and research reports for industry users, with interactive dashboards and pages optimized through server-side rendering.</p>
+                </section>
+                <section>
+                  <h4>Market intelligence functionality</h4>
+                  <p>The public Horizon platform provides market reports and industry statistics, including databooks, interactive dashboards, and downloadable report formats. Users can explore industry performance data rather than relying only on lengthy static reports.</p>
+                </section>
+                <section>
+                  <h4>Next.js, React.js, TypeScript, and MongoDB</h4>
+                  <p>The product interface uses Next.js and React.js with TypeScript. SSR-optimized pages support the public research experience, and MongoDB stores the platform’s market statistics and report data.</p>
+                </section>
+                <section>
+                  <h4>LangChain chatbot</h4>
+                  <p>A LangChain chatbot lets users query reports and data in natural language, so market information can be retrieved through conversation as well as through dashboards and report pages.</p>
+                </section>
+              </div>
+            </details>
             <a href="https://www.grandviewresearch.com/horizon" target="_blank" rel="noopener noreferrer">View public product page</a>
           </article>
-          <article class="case-card">
+
+          <article class="case-card reveal">
             <p class="kicker">03</p>
             <h3>Keystone</h3>
             <p class="case-sub">Internal reporting backend</p>
@@ -146,8 +265,47 @@
               <li>React.js</li>
               <li>MongoDB</li>
             </ul>
+            <details class="case-details">
+              <summary>View Keystone architecture</summary>
+              <div class="case-details-body">
+                <section>
+                  <h4>Reporting backend</h4>
+                  <p>Keystone is the internal reporting backend behind Horizon. Employees use it to create, manage, and store market research reports that the public Horizon platform depends on.</p>
+                </section>
+                <section>
+                  <h4>FastAPI and MongoDB</h4>
+                  <p>Python and FastAPI provide the backend services for report operations. MongoDB stores the report records used by the internal system and by Horizon.</p>
+                </section>
+                <section>
+                  <h4>React admin interface</h4>
+                  <p>A React.js admin interface gives employees an internal workspace for report management. It talks to the FastAPI backend rather than exposing those operations on the public Horizon site.</p>
+                </section>
+                <figure class="arch">
+                  <figcaption>Keystone backend architecture</figcaption>
+                  <ol class="arch-flow">
+                    <li>
+                      <strong>Employees</strong>
+                      <span>Internal users managing market research reports</span>
+                    </li>
+                    <li>
+                      <strong>Admin interface</strong>
+                      <span>React.js workspace for creating and managing reports</span>
+                    </li>
+                    <li>
+                      <strong>API layer</strong>
+                      <span>Python FastAPI services for report operations</span>
+                    </li>
+                    <li>
+                      <strong>Storage</strong>
+                      <span>MongoDB for report data used by Keystone and Horizon</span>
+                    </li>
+                  </ol>
+                </figure>
+              </div>
+            </details>
           </article>
-          <article class="case-card">
+
+          <article class="case-card reveal">
             <p class="kicker">04</p>
             <h3>Cribbly</h3>
             <p class="case-sub">Food ordering system</p>
@@ -161,7 +319,7 @@
               <li>Stripe</li>
             </ul>
           </article>
-          <article class="case-card">
+          <article class="case-card reveal">
             <p class="kicker">05</p>
             <h3>Teladent</h3>
             <p class="case-sub">Telehealth platform</p>
@@ -174,28 +332,28 @@
           </article>
         </div>
 
-        <header class="section-head compact">
+        <header class="section-head compact reveal">
           <p class="kicker">Earlier work</p>
           <h2>Additional projects</h2>
         </header>
         <div class="mini-grid">
-          <article><h3>Desktrack</h3><p>Productivity tracking tool for team efficiency.</p></article>
-          <article><h3>FlexForce</h3><p>Staffing solution with live updates, reporting, and payments.</p></article>
-          <article><h3>Food Listing</h3><p>Kitchen management system with user, blogger, and admin panels.</p></article>
-          <article><h3>Q Booker</h3><p>Review-based business listing app.</p></article>
-          <article><h3>EPR National</h3><p>Hiring and job portal for employer-employee communication.</p></article>
-          <article><h3>Lekha Link</h3><p>Publishing platform for young authors and educational writers.</p></article>
+          <article class="reveal"><h3>Desktrack</h3><p>Productivity tracking tool for team efficiency.</p></article>
+          <article class="reveal"><h3>FlexForce</h3><p>Staffing solution with live updates, reporting, and payments.</p></article>
+          <article class="reveal"><h3>Food Listing</h3><p>Kitchen management system with user, blogger, and admin panels.</p></article>
+          <article class="reveal"><h3>Q Booker</h3><p>Review-based business listing app.</p></article>
+          <article class="reveal"><h3>EPR National</h3><p>Hiring and job portal for employer-employee communication.</p></article>
+          <article class="reveal"><h3>Lekha Link</h3><p>Publishing platform for young authors and educational writers.</p></article>
         </div>
       </div>
     </section>
 
     <section class="section section-alt" id="about">
       <div class="wrap about-grid">
-        <header class="section-head">
+        <header class="section-head reveal">
           <p class="kicker">About</p>
           <h2>Full-stack engineering with agentic AI in production</h2>
         </header>
-        <div class="about-copy">
+        <div class="about-copy reveal">
           <p>AI / Agentic AI Engineer and Full Stack Developer with 6+ years of experience. Most recently built Prism AI at Grand View Research: drag-and-drop agent workflows, RAG with OpenAI embeddings and Qdrant, FastAPI services, AWS S3 storage, and Dockerized frontend and backend services.</p>
           <p>Earlier work includes Horizon and Keystone at Grand View Research, MERN and OpenAI features at Emizen Tech, and full-stack delivery with React.js, Laravel, Node.js, and MySQL at Aryavrat Infotech.</p>
         </div>
@@ -204,15 +362,16 @@
 
     <section class="section" id="experience">
       <div class="wrap">
-        <header class="section-head">
+        <header class="section-head reveal">
           <p class="kicker">Experience</p>
           <h2>Work history</h2>
         </header>
 
         <ol class="jobs">
-          <li>
+          <li class="reveal">
             <p class="job-date">May 2025 – 30 Oct 2026</p>
             <div>
+              <p class="job-status">Previous employment</p>
               <h3>Full Stack Developer</h3>
               <p class="job-org">Grand View Research</p>
               <ul class="plain-list">
@@ -224,7 +383,7 @@
               </ul>
             </div>
           </li>
-          <li>
+          <li class="reveal">
             <p class="job-date">May 2023 – May 2025</p>
             <div>
               <h3>Career break</h3>
@@ -235,7 +394,7 @@
               </ul>
             </div>
           </li>
-          <li>
+          <li class="reveal">
             <p class="job-date">Apr 2022 – May 2023</p>
             <div>
               <h3>MERN Stack Developer</h3>
@@ -247,9 +406,10 @@
               </ul>
             </div>
           </li>
-          <li>
+          <li class="reveal">
             <p class="job-date">Jan 2021 – Mar 2022</p>
             <div>
+              <p class="job-status">Previous employment</p>
               <h3>Software Engineer</h3>
               <p class="job-org">Grand View Research</p>
               <ul class="plain-list">
@@ -258,7 +418,7 @@
               </ul>
             </div>
           </li>
-          <li>
+          <li class="reveal">
             <p class="job-date">Jun 2018 – Dec 2020</p>
             <div>
               <h3>Software Engineer</h3>
@@ -275,34 +435,94 @@
 
     <section class="section section-alt" id="stack">
       <div class="wrap">
-        <header class="section-head">
+        <header class="section-head reveal">
           <p class="kicker">Stack</p>
           <h2>Tools used in production work</h2>
         </header>
+        <div class="skill-highlight reveal" aria-label="Core expertise">
+          <article>
+            <h3>Agentic AI</h3>
+            <p>Multi-agent workflows and tool-using agents in production systems.</p>
+          </article>
+          <article>
+            <h3>RAG</h3>
+            <p>Document chunking, embeddings, semantic search, and grounded answers.</p>
+          </article>
+          <article>
+            <h3>LangGraph</h3>
+            <p>Agent orchestration for multi-step workflow execution.</p>
+          </article>
+          <article>
+            <h3>Python</h3>
+            <p>Backend services, FastAPI APIs, and AI pipeline implementation.</p>
+          </article>
+        </div>
         <div class="stack-grid">
-          <article>
+          <article class="reveal">
             <h3>AI / Generative AI</h3>
-            <p>LangChain · LangGraph · MCP · RAG · Multi-Agent Orchestration · Vector Embeddings · OpenAI API · LLM · Prompt Engineering · Tool Calling · AI Workflow Automation</p>
+            <ul class="chips">
+              <li>LangChain</li>
+              <li>LangGraph</li>
+              <li>MCP</li>
+              <li>RAG</li>
+              <li>Multi-Agent Orchestration</li>
+              <li>Vector Embeddings</li>
+              <li>OpenAI API</li>
+              <li>LLM</li>
+              <li>Prompt Engineering</li>
+              <li>Tool Calling</li>
+              <li>AI Workflow Automation</li>
+            </ul>
           </article>
-          <article>
+          <article class="reveal">
             <h3>Frontend</h3>
-            <p>Next.js · React.js · TypeScript · React Flow · JavaScript (ES6+)</p>
+            <ul class="chips">
+              <li>Next.js</li>
+              <li>React.js</li>
+              <li>TypeScript</li>
+              <li>React Flow</li>
+              <li>JavaScript (ES6+)</li>
+            </ul>
           </article>
-          <article>
+          <article class="reveal">
             <h3>Backend</h3>
-            <p>Python · FastAPI · Node.js · Express.js · Laravel</p>
+            <ul class="chips">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>Node.js</li>
+              <li>Express.js</li>
+              <li>Laravel</li>
+            </ul>
           </article>
-          <article>
+          <article class="reveal">
             <h3>Data</h3>
-            <p>Qdrant · PostgreSQL · MongoDB · MySQL</p>
+            <ul class="chips">
+              <li>Qdrant</li>
+              <li>PostgreSQL</li>
+              <li>MongoDB</li>
+              <li>MySQL</li>
+            </ul>
           </article>
-          <article>
+          <article class="reveal">
             <h3>Cloud and delivery</h3>
-            <p>AWS · Docker · CI/CD · Git · GitHub</p>
+            <ul class="chips">
+              <li>AWS</li>
+              <li>Docker</li>
+              <li>CI/CD</li>
+              <li>Git</li>
+              <li>GitHub</li>
+            </ul>
           </article>
-          <article>
+          <article class="reveal">
             <h3>APIs and payments</h3>
-            <p>RESTful API · GraphQL · Apollo · Stripe · Flutterwave · Payment Gateway Integration</p>
+            <ul class="chips">
+              <li>RESTful API</li>
+              <li>GraphQL</li>
+              <li>Apollo</li>
+              <li>Stripe</li>
+              <li>Flutterwave</li>
+              <li>Payment Gateway Integration</li>
+            </ul>
           </article>
         </div>
       </div>
@@ -310,7 +530,7 @@
 
     <section class="section" id="education">
       <div class="wrap edu-grid">
-        <article>
+        <article class="reveal">
           <p class="kicker">Education</p>
           <h2>Academic background</h2>
           <ul class="edu-list">
@@ -326,7 +546,7 @@
             </li>
           </ul>
         </article>
-        <article>
+        <article class="reveal">
           <p class="kicker">Certifications</p>
           <h2>GUVI Geek Network</h2>
           <ul class="edu-list">
@@ -349,7 +569,7 @@
 
     <section class="section contact" id="contact">
       <div class="wrap contact-grid">
-        <div>
+        <div class="reveal">
           <p class="kicker">Contact</p>
           <h2>Let’s talk about the next role</h2>
           <p>Open to Full Stack Developer and AI / Agentic AI Engineer opportunities.</p>
@@ -357,7 +577,7 @@
             <a class="btn btn-primary" href="mailto:nidhigurjar7714@gmail.com">Email Nidhi</a>
           </div>
         </div>
-        <ul class="contact-list">
+        <ul class="contact-list reveal">
           <li><span>Email</span><a href="mailto:nidhigurjar7714@gmail.com">nidhigurjar7714@gmail.com</a></li>
           <li><span>LinkedIn</span><a href="https://linkedin.com/in/nidhigurjar" target="_blank" rel="noopener noreferrer">linkedin.com/in/nidhigurjar</a></li>
           <li><span>Location</span><p>Jaipur, Rajasthan, India</p></li>
@@ -373,6 +593,6 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js" defer></script>
 </body>
 </html>
